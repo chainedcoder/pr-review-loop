@@ -1,0 +1,7 @@
+{
+  "model": "gemini-4-neon-medium",
+  "maxRevisionsPerPr": 4,
+  "repositories": {
+    "your-account/your-repository": "gemini"
+  }
+}
